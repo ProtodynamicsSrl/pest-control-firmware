@@ -1,6 +1,6 @@
 {
-  "version": "0.3.4",
-  "url": "https://raw.githubusercontent.com/ProtodynamicsSrl/pest-control-firmware/main/Bioguardian/bioguardian_firmware_0.3.4.bin",
+  "version": "0.3.5",
+  "url": "https://raw.githubusercontent.com/ProtodynamicsSrl/pest-control-firmware/main/Bioguardian/bioguardian_firmware_0.3.5.bin",
   "size": 1347056,
-  "sha256": "ebd5e9040305178a729379d5dc9ba61c3af9b8036c1c7f2fc797dbddc0359dc8"
+  "sha256": "b2416746a14a5fe340bf295f0d3bcbb921f16a3cc1809cf344f874d53847743f"
 }
